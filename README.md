@@ -15,3 +15,5 @@ A Web application that connects blood donors with people who need blood
 -Agile Board
 -Markdown
 
+##Branching Strategy
+-feature : Donor Registration, people register who wants to give blood donation
