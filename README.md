@@ -17,3 +17,4 @@ A Web application that connects blood donors with people who need blood
 
 ##Branching Strategy
 -feature-UserLogin:UserName,Password,Email
+-feature : Donor Registration, people register who wants to give blood donation
