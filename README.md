@@ -1,27 +1,26 @@
 # Agile-LifeLink
 
 ## Project Description
-A Web application that connects blood donors with people who need blood
+A web application that connects blood donors with people who need blood.
 
 ## Team Members
-
--Dnyaneshwari Ghorpade
-
--Kashish Kadam
-
--Sayali Ghule
-
--Aishwarya Harde
-
--Komal Kewat
+- Dnyaneshwari Ghorpade (Team Leader): Creates repository, donor registration
+- Kashish Kadam: Admin (approve and delete donors)
+- Sayali Ghule: User login (username, password, email)
+- Aishwarya Harde: Search donors by blood group and city
+- Komal Kewat: Report of available blood groups
 
 ## Tools Used
+- GitHub
+- Agile Board
+- Markdown
 
--GitHub
-
--Agile Board
-
--Markdown
+## Branching Strategy
+- feature-DonorRegistration: People who want to donate blood register
+- feature-UserLogin: Username, password and email
+- feature-SearchDonor: Search donors by blood group and city
+- feature-Admin: Approves donors and deletes a donor
+- feature-Report: Available blood groups
 
 ## Branching Strategy
 
