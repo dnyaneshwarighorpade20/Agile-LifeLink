@@ -69,15 +69,15 @@ A web application that connects blood donors with people who need blood.
 ## Acceptance Criteria ( Given - When - Then )
 
 
-- US-1 :
+- US-1 : Donor Registration
 - Given : the donor is on the registration page.
 - When : valid details are entered.
 - Then : a new donor account is created with status Pending.
-- US-2 :
+- US-2 : Donor Login
 - Given : the donor has a registered account.
 - When : correct email and password are entered.
 - Then : the donor is logged in successfully.
-- US-3 :
+- US-3 : Search Blood Donors
 - Given : the seeker is on the home page.
 - When : blood group and city are selected and Search is clicked.
 - Then : a list of matching approved donors is displayed.
