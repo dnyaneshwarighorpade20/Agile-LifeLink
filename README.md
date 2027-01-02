@@ -37,13 +37,11 @@ A web application that connects blood donors with people who need blood.
 
 ## Stakeholder Identification 
 
-|-Donor:| Registers as a blood donor and keeps own details and availability updated |
-
-|-Blood Seeker:| Searches for donors by blood group and city and contacts them |
-
--Admin: Approves genuine donors and removes fake or duplicate entries
-
--Product Owner: Decides features and priorities of the product backlog
-
--Tester: Checks that each feature works as per its acceptance criteria
+| Stakeholder | Role and Resposibility |
+|---|---|
+| Donor | Registers as a blood donor and keeps own details and availability updated. |
+| Blood Seeker | Searches for donors by blood group and city and contacts them. |
+| Admin | Approves genuine donors and removes fake or duplicate entries. |
+| Product Owner | Decides features and priorities of the product backlog. |
+| Tester | Checks that each feature works as per its acceptance criteria. |
 
