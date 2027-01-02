@@ -45,3 +45,23 @@ A web application that connects blood donors with people who need blood.
 | Product Owner | Decides features and priorities of the product backlog. |
 | Tester | Checks that each feature works as per its acceptance criteria. |
 
+
+## User Stories - LifeLink
+
+- US-1 :
+       As a donor, I want to register with my blood group and city, so that people in need can find me.
+- US-2 :
+       As a donor, I want to log in securely, so that my details stay protected.
+- US-3 :
+       As a blood seeker, I want to search donors by blood group and city, so that I can find a donor quickly.
+- US-4 :
+       As a blood seeker, I want to view contact details of approved donors, so that I can reach them in an emergency.
+- US-5 :
+       As a donor, I want to update my availability status, so that I am contacted only when I can donate.
+- US-6 :
+       As an admin, I want to approve donor registrations, so that only genuine donors are shown.
+- US-7 :
+       As an admin, I want to delete fake or duplicate donors, so that the data stays reliable.
+- US-8 :
+       As an admin, I want to view a report of available blood groups, so that I know which blood groups are available.
+
