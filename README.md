@@ -102,3 +102,13 @@ A web application that connects blood donors with people who need blood.
 - When : the admin opens the report page.
 - Then : the available blood groups are displayed with donor counts.
 
+
+## Definition of Ready (DoR)
+
+- A user story is considered Ready when :
+
+- Clear description is available.
+- Acceptance criteria are defined.
+- Business value is confirmed.
+- Dependencies are identified.
+- Estimated by the team.
