@@ -105,10 +105,18 @@ A web application that connects blood donors with people who need blood.
 
 ## Definition of Ready (DoR)
 
-- A user story is considered Ready when :
-
 - Clear description is available.
 - Acceptance criteria are defined.
 - Business value is confirmed.
 - Dependencies are identified.
 - Estimated by the team.
+
+
+## Definition of Done (DoD)
+
+- Code is completed and reviewed.
+- Acceptance criteria are satisfied.
+- Unit testing is completed.
+- No critical bugs remain.
+- Documentation is updated.
+- Feature is deployed to test environment.
