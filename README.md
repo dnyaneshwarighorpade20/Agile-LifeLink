@@ -65,3 +65,40 @@ A web application that connects blood donors with people who need blood.
 - US-8 :
        As an admin, I want to view a report of available blood groups, so that I know which blood groups are available.
 
+
+## Acceptance Criteria ( Given - When - Then )
+
+
+- US-1 :
+- Given : the donor is on the registration page.
+- When : valid details are entered.
+- Then : a new donor account is created with status Pending.
+- US-2 :
+- Given : the donor has a registered account.
+- When : correct email and password are entered.
+- Then : the donor is logged in successfully.
+- US-3 :
+- Given : the seeker is on the home page.
+- When : blood group and city are selected and Search is clicked.
+- Then : a list of matching approved donors is displayed.
+- US-4 :
+- Given : the seeker has searched for donors.
+- When : the seeker opens a donor from the results.
+- Then : the donor's name, phone and city are displayed.
+- US-5 :
+- Given : the donor is logged in.
+- When : the donor changes status to Not Available.
+- Then : the donor no longer appears in search results.
+- US-6 :
+- Given : a donor has registered and is Pending.
+- When : the admin clicks Approve.
+- Then : the donor status changes to Approved.
+- US-7 :
+- Given : the admin is logged in.
+- When : the admin deletes a donor record.
+- Then : the donor is removed from the system.
+- US-8 :
+- Given : the admin is logged in.
+- When : the admin opens the report page.
+- Then : the available blood groups are displayed with donor counts.
+
