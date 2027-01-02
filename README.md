@@ -81,23 +81,23 @@ A web application that connects blood donors with people who need blood.
 - Given : the seeker is on the home page.
 - When : blood group and city are selected and Search is clicked.
 - Then : a list of matching approved donors is displayed.
-- US-4 :
+- US-4 : View Donor Contact Details
 - Given : the seeker has searched for donors.
 - When : the seeker opens a donor from the results.
 - Then : the donor's name, phone and city are displayed.
-- US-5 :
+- US-5 : Update Donor Availability
 - Given : the donor is logged in.
 - When : the donor changes status to Not Available.
 - Then : the donor no longer appears in search results.
-- US-6 :
+- US-6 : Approve Donor Registration
 - Given : a donor has registered and is Pending.
 - When : the admin clicks Approve.
 - Then : the donor status changes to Approved.
-- US-7 :
+- US-7 : Delete Fake or Duplicate Record
 - Given : the admin is logged in.
 - When : the admin deletes a donor record.
 - Then : the donor is removed from the system.
-- US-8 :
+- US-8 : View Blood Availability Report
 - Given : the admin is logged in.
 - When : the admin opens the report page.
 - Then : the available blood groups are displayed with donor counts.
