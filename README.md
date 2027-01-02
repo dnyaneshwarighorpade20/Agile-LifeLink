@@ -5,8 +5,8 @@ A web application that connects blood donors with people who need blood.
 
 ## Team Members
 - Dnyaneshwari Ghorpade (Team Leader): Creates repository, donor registration
-- Kashish Kadam: Admin (approve and delete donors)
-- Sayali Ghule: User login (username, password, email)
+- Sayali Ghule: Admin (approve and delete donors)
+- Kashish Kadam: User login (username, password, email)
 - Komal Kewat: Search donors by blood group and city
 - Aishwarya Harde: Report of available blood groups
 
